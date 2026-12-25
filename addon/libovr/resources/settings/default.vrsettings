@@ -1,0 +1,13 @@
+{
+  "driver_libovr": {
+    "enable": true,
+    "force_translation": false,
+    "extra_folders": "",
+    "hand_pitch": 0,
+    "hand_yaw": 0,
+    "hand_roll": 0,
+    "hand_side": 0,
+    "hand_up": 0,
+    "hand_back": 0
+  }
+}

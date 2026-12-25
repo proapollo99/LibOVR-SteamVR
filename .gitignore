@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+.claude/settings.local.json
+node_modules/
+build/
+__pycache__/
+build/
+*.obj
+*.exp
+*.lib
